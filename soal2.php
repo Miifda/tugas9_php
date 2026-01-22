@@ -25,3 +25,4 @@ echo "Lebar: " . $persegi->lebar . "<br>";
 echo "<b>Luas Persegi Panjang adalah: " . $persegi->hitungLuas() . "</b>";
 
 ?>
+
