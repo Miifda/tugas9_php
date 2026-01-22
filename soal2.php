@@ -1,22 +1,27 @@
 <?php
 
-class Mahasiswa {
+class PersegiPanjang {
     // Property
-    public $nama;
+    public $panjang;
+    public $lebar;
 
-    // Method untuk menampilkan nama
-    public function tampilkanNama() {
-        return "Nama mahasiswa ini adalah: " . $this->nama;
+    // Method untuk menghitung luas
+    public function hitungLuas() {
+        $luas = $this->panjang * $this->lebar;
+        return $luas;
     }
 }
 
-// Membuat objek dari class Mahasiswa
-$mahasiswa1 = new Mahasiswa();
+// 1. Membuat objek dari class PersegiPanjang
+$persegi = new PersegiPanjang();
 
-// Mengisi property nama
-$mahasiswa1->nama = "Budi Santoso";
+// 2. Mengisi nilai property
+$persegi->panjang = 10;
+$persegi->lebar = 5;
 
-// Memanggil method tampilkanNama
-echo $mahasiswa1->tampilkanNama();
+// 3. Menampilkan hasil luas
+echo "Panjang: " . $persegi->panjang . "<br>";
+echo "Lebar: " . $persegi->lebar . "<br>";
+echo "<b>Luas Persegi Panjang adalah: " . $persegi->hitungLuas() . "</b>";
 
 ?>
